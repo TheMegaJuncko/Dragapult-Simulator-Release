@@ -10,7 +10,8 @@
             "ENERGY_BALL",
             "OUTRAGE",
             "WEATHER_BALL_ICE",
-            "ICY_WIND"
+            "ICY_WIND",
+            "CHILLING_WATER"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -46,7 +47,8 @@
             "ENERGY_BALL",
             "OUTRAGE",
             "WEATHER_BALL_ICE",
-            "ICY_WIND"
+            "ICY_WIND",
+            "CHILLING_WATER"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -1954,7 +1956,8 @@
             "CROSS_POISON",
             "ROCK_BLAST",
             "WATER_PULSE",
-            "LIQUIDATION"
+            "LIQUIDATION",
+            "ROCK_SLIDE"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -2296,7 +2299,8 @@
             "EARTHQUAKE",
             "BODY_SLAM",
             "MIRROR_COAT",
-            "ICY_WIND"
+            "ICY_WIND",
+            "CHILLING_WATER"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -2933,7 +2937,8 @@
             "ICE_PUNCH",
             "SURF",
             "PLAY_ROUGH",
-            "LIQUIDATION"
+            "LIQUIDATION",
+            "BRICK_BREAK"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -3767,7 +3772,9 @@
         },
         "chargedMoves": [
             "CRUNCH",
-            "THUNDER"
+            "THUNDER",
+            "DIG",
+            "PSYCHIC_FANGS"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -3782,7 +3789,8 @@
         ],
         "fastMoves": [
             "SPARK",
-            "BITE"
+            "BITE",
+            "VOLT_SWITCH"
         ],
         "released": true,
         "speciesId": "boltund",
@@ -4985,7 +4993,8 @@
             "SURF",
             "ANCIENT_POWER",
             "BODY_SLAM",
-            "LIQUIDATION"
+            "LIQUIDATION",
+            "ROCK_SLIDE"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -5000,7 +5009,8 @@
         ],
         "fastMoves": [
             "WATER_GUN",
-            "ROCK_THROW"
+            "ROCK_THROW",
+            "LOW_KICK"
         ],
         "released": true,
         "speciesId": "carracosta",
@@ -6529,7 +6539,8 @@
             "MOONBLAST",
             "PSYCHIC",
             "SWIFT",
-            "DRAINING_KISS"
+            "DRAINING_KISS",
+            "MYSTICAL_FIRE"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -6569,7 +6580,8 @@
             "MOONBLAST",
             "PSYCHIC",
             "SWIFT",
-            "DRAINING_KISS"
+            "DRAINING_KISS",
+            "MYSTICAL_FIRE"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -6591,11 +6603,11 @@
             "CHARM",
             "FAIRY_WIND"
         ],
-        "released": false,
+        "released": true,
         "speciesId": "clefable_mega",
         "types": [
             "fairy",
-            "none"
+            "flying"
         ]
     },
     {
@@ -9759,7 +9771,8 @@
             "OUTRAGE",
             "DRAGON_PULSE",
             "FLY",
-            "SWIFT"
+            "SWIFT",
+            "HEAT_WAVE"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -10615,7 +10628,9 @@
         "chargedMoves": [
             "CRUNCH",
             "THUNDERBOLT",
-            "DISCHARGE"
+            "DISCHARGE",
+            "LUNGE",
+            "AQUA_TAIL"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -10631,7 +10646,8 @@
         ],
         "fastMoves": [
             "ACID",
-            "SPARK"
+            "SPARK",
+            "VOLT_SWITCH"
         ],
         "released": true,
         "speciesId": "eelektrik",
@@ -10651,7 +10667,9 @@
             "THUNDERBOLT",
             "ACID_SPRAY",
             "DRAGON_CLAW",
-            "LIQUIDATION"
+            "LIQUIDATION",
+            "LUNGE",
+            "PSYCHIC_FANGS"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -10880,7 +10898,9 @@
         "chargedMoves": [
             "THUNDER",
             "THUNDER_PUNCH",
-            "THUNDERBOLT"
+            "THUNDERBOLT",
+            "WILD_CHARGE",
+            "CROSS_CHOP"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -10896,7 +10916,8 @@
         ],
         "fastMoves": [
             "LOW_KICK",
-            "THUNDER_SHOCK"
+            "THUNDER_SHOCK",
+            "KARATE_CHOP"
         ],
         "released": true,
         "speciesId": "electabuzz",
@@ -12213,7 +12234,8 @@
         ],
         "fastMoves": [
             "CHARGE_BEAM",
-            "TACKLE"
+            "TACKLE",
+            "THUNDER_SHOCK"
         ],
         "released": true,
         "speciesId": "flaaffy",
@@ -12265,7 +12287,8 @@
         "chargedMoves": [
             "AERIAL_ACE",
             "BRAVE_BIRD",
-            "UPPER_HAND"
+            "UPPER_HAND",
+            "TRIPLE_AXEL"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -13453,7 +13476,8 @@
         "chargedMoves": [
             "ROCK_BLAST",
             "ROCK_TOMB",
-            "ANCIENT_POWER"
+            "ANCIENT_POWER",
+            "DYNAMIC_PUNCH"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -14628,7 +14652,9 @@
         "chargedMoves": [
             "ROCK_BLAST",
             "STONE_EDGE",
-            "WILD_CHARGE"
+            "WILD_CHARGE",
+            "BRICK_BREAK",
+            "ROCK_SLIDE"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -15353,7 +15379,9 @@
         "chargedMoves": [
             "ROCK_BLAST",
             "STONE_EDGE",
-            "THUNDERBOLT"
+            "THUNDERBOLT",
+            "EARTH_POWER",
+            "ROCK_SLIDE"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -16240,7 +16268,8 @@
             "DYNAMIC_PUNCH",
             "HEAVY_SLAM",
             "SUPER_POWER",
-            "UPPER_HAND"
+            "UPPER_HAND",
+            "CHILLING_WATER"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -18790,7 +18819,8 @@
             "IRON_HEAD",
             "X_SCISSOR",
             "FOCUS_BLAST",
-            "FOUL_PLAY"
+            "FOUL_PLAY",
+            "KOWTOW_CLEAVE"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -20580,7 +20610,8 @@
         "chargedMoves": [
             "FLAME_CHARGE",
             "FLAMETHROWER",
-            "CRUNCH"
+            "CRUNCH",
+            "SWIFT"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -21832,7 +21863,8 @@
             "FLASH_CANNON",
             "WILD_CHARGE",
             "ZAP_CANNON",
-            "MIRROR_SHOT"
+            "MIRROR_SHOT",
+            "MAGNET_BOMB"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -26074,7 +26106,8 @@
             "ANCIENT_POWER",
             "HYDRO_PUMP",
             "ROCK_BLAST",
-            "ROCK_SLIDE"
+            "ROCK_SLIDE",
+            "SCALD"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -26636,7 +26669,8 @@
             "SAND_TOMB",
             "SHADOW_BALL",
             "EARTH_POWER",
-            "SCORCHING_SANDS"
+            "SCORCHING_SANDS",
+            "CHILLING_WATER"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -29271,7 +29305,8 @@
             "FLAME_CHARGE",
             "SOLAR_BEAM",
             "DARK_PULSE",
-            "OVERHEAT"
+            "OVERHEAT",
+            "SWIFT"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -29315,9 +29350,10 @@
             ]
         },
         "fastMoves": [
-            "COUNTER"
+            "COUNTER",
+            "SOAK"
         ],
-        "released": false,
+        "released": true,
         "speciesId": "pyukumuku",
         "types": [
             "water",
@@ -30250,7 +30286,8 @@
             "BLIZZARD",
             "EARTHQUAKE",
             "FOCUS_BLAST",
-            "THUNDER"
+            "THUNDER",
+            "ICE_BEAM"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -30393,7 +30430,8 @@
             "FOCUS_BLAST",
             "STONE_EDGE",
             "ZAP_CANNON",
-            "EARTHQUAKE"
+            "EARTHQUAKE",
+            "METEOR_BEAM"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -32885,10 +32923,10 @@
         ],
         "defaultIVs": {
             "cp1500": [
-                17.0,
-                4,
+                16.5,
                 12,
-                15
+                10,
+                14
             ]
         },
         "fastMoves": [
@@ -32932,10 +32970,10 @@
         ],
         "defaultIVs": {
             "cp1500": [
-                15.5,
-                4,
-                13,
-                9
+                15.0,
+                10,
+                14,
+                10
             ]
         },
         "fastMoves": [
@@ -36425,7 +36463,8 @@
             "BRAVE_BIRD",
             "CLOSE_COMBAT",
             "HEAT_WAVE",
-            "FLY"
+            "FLY",
+            "BLAZE_KICK"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -36462,7 +36501,8 @@
             "BRAVE_BIRD",
             "CLOSE_COMBAT",
             "HEAT_WAVE",
-            "FLY"
+            "FLY",
+            "BLAZE_KICK"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -36575,7 +36615,8 @@
             "PSYCHIC",
             "THUNDER",
             "SURF",
-            "AQUA_JET"
+            "AQUA_JET",
+            "TRIPLE_AXEL"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -36631,7 +36672,8 @@
             "PSYCHIC",
             "THUNDER",
             "SURF",
-            "AQUA_JET"
+            "AQUA_JET",
+            "TRIPLE_AXEL"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -37036,7 +37078,8 @@
         ],
         "fastMoves": [
             "COUNTER",
-            "ROCK_THROW"
+            "ROCK_THROW",
+            "LOW_KICK"
         ],
         "released": true,
         "speciesId": "sudowoodo",
@@ -40144,7 +40187,8 @@
             "STOMP",
             "ANCIENT_POWER",
             "DRAGON_CLAW",
-            "ROCK_TOMB"
+            "ROCK_TOMB",
+            "PSYCHIC_FANGS"
         ],
         "defaultIVs": {
             "cp1500": [
@@ -41633,7 +41677,8 @@
         ],
         "fastMoves": [
             "BITE",
-            "WATER_GUN"
+            "WATER_GUN",
+            "WATERFALL"
         ],
         "released": true,
         "speciesId": "wartortle",

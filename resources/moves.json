@@ -346,7 +346,7 @@
         "energy": 45,
         "energyGain": 0,
         "moveId": "BLEAKWIND_STORM",
-        "power": 60,
+        "power": 70,
         "turns": 1,
         "type": "flying"
     },
@@ -489,7 +489,7 @@
         "energy": 35,
         "energyGain": 0,
         "moveId": "BRUTAL_SWING",
-        "power": 55,
+        "power": 60,
         "turns": 1,
         "type": "dark"
     },
@@ -624,6 +624,19 @@
         "type": "water"
     },
     {
+        "abbreviation": "CW+",
+        "buffs": [
+            0,
+            0
+        ],
+        "energy": 40,
+        "energyGain": 0,
+        "moveId": "CHILLING_WATER_PLUS",
+        "power": 45,
+        "turns": 1,
+        "type": "water"
+    },
+    {
         "abbreviation": "ClS",
         "buffs": [
             0,
@@ -697,7 +710,7 @@
         "energy": 35,
         "energyGain": 0,
         "moveId": "CROSS_CHOP",
-        "power": 55,
+        "power": 60,
         "turns": 1,
         "type": "fighting"
     },
@@ -811,7 +824,7 @@
             0,
             0
         ],
-        "energy": 50,
+        "energy": 45,
         "energyGain": 0,
         "moveId": "DIG",
         "power": 70,
@@ -1724,7 +1737,7 @@
         "energy": 45,
         "energyGain": 0,
         "moveId": "HEAT_WAVE",
-        "power": 75,
+        "power": 85,
         "turns": 1,
         "type": "fire"
     },
@@ -2657,10 +2670,10 @@
             0,
             0
         ],
-        "energy": 45,
+        "energy": 50,
         "energyGain": 0,
         "moveId": "MUD_BOMB",
-        "power": 65,
+        "power": 75,
         "turns": 1,
         "type": "ground"
     },
@@ -3203,7 +3216,7 @@
             0,
             0
         ],
-        "energy": 45,
+        "energy": 50,
         "energyGain": 0,
         "moveId": "PSYSTRIKE",
         "power": 90,
@@ -3346,10 +3359,10 @@
             0,
             0
         ],
-        "energy": 45,
+        "energy": 40,
         "energyGain": 0,
         "moveId": "ROCK_SLIDE",
-        "power": 75,
+        "power": 70,
         "turns": 1,
         "type": "rock"
     },
@@ -3373,7 +3386,7 @@
             0
         ],
         "energy": 0,
-        "energyGain": 5,
+        "energyGain": 4,
         "moveId": "ROCK_THROW",
         "power": 8,
         "turns": 2,
@@ -3453,7 +3466,7 @@
         "energy": 45,
         "energyGain": 0,
         "moveId": "SANDSEAR_STORM",
-        "power": 60,
+        "power": 70,
         "turns": 1,
         "type": "ground"
     },
@@ -4048,10 +4061,10 @@
             0,
             0
         ],
-        "energy": 50,
+        "energy": 35,
         "energyGain": 0,
         "moveId": "SYNCHRONOISE",
-        "power": 80,
+        "power": 65,
         "turns": 1,
         "type": "psychic"
     },
@@ -4269,7 +4282,7 @@
             0,
             0
         ],
-        "energy": 45,
+        "energy": 40,
         "energyGain": 0,
         "moveId": "TRIPLE_AXEL",
         "power": 60,
@@ -4532,7 +4545,7 @@
         "energy": 45,
         "energyGain": 0,
         "moveId": "WILDBOLT_STORM",
-        "power": 60,
+        "power": 70,
         "turns": 1,
         "type": "electric"
     },
